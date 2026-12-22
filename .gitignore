@@ -213,3 +213,7 @@ GitHub.sublime-settings
 *.SVE
 *.PAL
 assets/
+
+# pnpm's, local only: never committed (CI writes the workspace file)
+pnpm-workspace.yaml
+pnpm-lock.yaml
